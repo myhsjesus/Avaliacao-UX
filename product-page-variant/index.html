@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OfficeSupply Online — Kit Escritório Premium Executivo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Barra Superior Institucional (Confiança B2B/B2C) -->
+    <div class="announcement-bar">
+        <div class="container announcement-inner">
+            <span>Frete Grátis em pedidos corporativos acima de R$ 250 • Emissão de NF-e imediata para CNPJ e CPF</span>
+        </div>
+    </div>
+
+    <!-- Cabeçalho Limpo com Hierarquia Visual -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#" class="brand" aria-label="OfficeSupply Online Início">
+                <span class="brand-mark" aria-hidden="true">OS</span>
+                <span class="brand-name">OfficeSupply <strong>Online</strong></span>
+            </a>
+            <nav aria-label="Navegação principal">
+                <ul class="nav-list">
+                    <li><a href="#">Início</a></li>
+                    <li><a href="#" class="active" aria-current="page">Kits Executivos</a></li>
+                    <li><a href="#">Ergonomia</a></li>
+                    <li><a href="#">Atendimento Corporativo</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Breadcrumb para Orientação e Redução de Carga Cognitiva -->
+        <nav class="breadcrumb" aria-label="Caminho de navegação">
+            <ol>
+                <li><a href="#">Início</a></li>
+                <li><a href="#">Kits Essenciais</a></li>
+                <li aria-current="page">Kit Escritório Premium Clássico</li>
+            </ol>
+        </nav>
+
+        <!-- Seção Principal do Produto (Acima da Dobra) -->
+        <section class="product-hero" aria-labelledby="product-heading">
+            <!-- Coluna Visual -->
+            <div class="product-gallery">
+                <div class="gallery-frame">
+                    <span class="badge-editorial">Linha Executiva • Mais Vendido B2B</span>
+                    <img src="img001.jpeg" alt="Kit Escritório Premium Clássico em couro sintético azul marinho com porta-canetas, organizador, porta-cartões e porta-copos sobre mesa">
+                </div>
+                <div class="gallery-highlights" aria-label="Destaques visuais do acabamento">
+                    <div class="highlight-pill">
+                        <span class="pill-title">Acabamento Costurado</span>
+                        <span class="pill-desc">Couro sintético de alta durabilidade</span>
+                    </div>
+                    <div class="highlight-pill">
+                        <span class="pill-title">Interior Aveludado</span>
+                        <span class="pill-desc">Proteção contra riscos em acessórios</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Coluna de Decisão e Conversão -->
+            <div class="product-buy-box">
+                <div class="meta-top">
+                    <span class="sku-tag">SKU: OS-KIT-PREM01</span>
+                    <div class="rating-pill" aria-label="Nota 4,9 de 5 baseada em 142 avaliações">
+                        <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                        <span class="rating-score">4,9</span>
+                        <span class="rating-count">(142 avaliações)</span>
+                    </div>
+                </div>
+
+                <h1 id="product-heading" class="product-title">Kit Escritório Premium Clássico</h1>
+                <p class="product-subtitle">Conjunto executivo completo de 4 peças para organização de mesa, home office e presentes corporativos.</p>
+
+                <!-- Cartão de Ancoragem de Preço (Contraste WCAG AAA) -->
+                <div class="pricing-card">
+                    <div class="pricing-anchor">
+                        <span class="anchor-label">Valor dos itens avulsos: <del>R$ 359,90</del></span>
+                        <span class="savings-badge">Economia de R$ 60,00 (17% OFF)</span>
+                    </div>
+                    <div class="pricing-main">
+                        <span class="currency">R$</span>
+                        <span class="price-value">299,90</span>
+                        <span class="price-note">à vista no PIX ou boleto</span>
+                    </div>
+                    <p class="installment-info">ou em até <strong>6x de R$ 49,98 sem juros</strong> no cartão corporativo</p>
+                </div>
+
+                <!-- Seletor de Quantidade + CTA Primário de Alta Proeminência -->
+                <div class="purchase-controls">
+                    <div class="qty-selector" role="group" aria-label="Selecionar quantidade">
+                        <button type="button" class="qty-btn" id="qty-minus" aria-label="Diminuir quantidade">&minus;</button>
+                        <input type="number" id="qty-input" value="1" min="1" max="50" aria-label="Quantidade">
+                        <button type="button" class="qty-btn" id="qty-plus" aria-label="Aumentar quantidade">+</button>
+                    </div>
+                    <button type="button" id="btn-add-cart" class="btn-primary-cta">
+                        <span>Adicionar Kit ao Carrinho</span>
+                        <span class="cta-sub">Envio imediato • Frete Grátis</span>
+                    </button>
+                </div>
+
+                <!-- Feedback Acessível de Ação (Estado de Sistema Visível - Heurística de Nielsen #1) -->
+                <div id="cart-toast" class="cart-toast" role="status" aria-live="polite" hidden></div>
+
+                <!-- Matriz de Confiança e Redução de Fricção -->
+                <div class="trust-grid" aria-label="Garantias da compra">
+                    <div class="trust-item">
+                        <span class="trust-icon" aria-hidden="true">&#10003;</span>
+                        <div>
+                            <strong>Frete Grátis Garantido</strong>
+                            <span>Entrega expressa em até 24h úteis</span>
+                        </div>
+                    </div>
+                    <div class="trust-item">
+                        <span class="trust-icon" aria-hidden="true">&#10003;</span>
+                        <div>
+                            <strong>Faturamento B2B e B2C</strong>
+                            <span>Nota Fiscal automática para CNPJ/CPF</span>
+                        </div>
+                    </div>
+                    <div class="trust-item">
+                        <span class="trust-icon" aria-hidden="true">&#10003;</span>
+                        <div>
+                            <strong>Garantia Estendida</strong>
+                            <span>12 meses contra defeitos de fabricação</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Especificações Escaneáveis (Lei de Miller / Chunking) -->
+                <div class="specs-accordion">
+                    <h2 class="specs-title">Composição do Kit (4 Peças Coordenadas)</h2>
+                    <ul class="specs-list">
+                        <li><strong>Porta-Canetas Executivo:</strong> Estrutura rígida com costura aparente e base antiderrapante.</li>
+                        <li><strong>Organizador de Mesa Compacto:</strong> Compartimento ideal para post-its, clipes e acessórios diários.</li>
+                        <li><strong>Porta-Cartões e Documentos:</strong> Acesso ergonômico frontal para cartões de visita e lembretes.</li>
+                        <li><strong>Porta-Copos Coordenado:</strong> Revestimento resistente à umidade e fácil higienização.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Cross-Sell Contextual (Aumento de Ticket Médio) -->
+        <section class="cross-sell-section" aria-labelledby="cross-sell-heading">
+            <div class="section-header">
+                <div>
+                    <span class="eyebrow">Ergonomia &amp; Produtividade</span>
+                    <h2 id="cross-sell-heading">Complete Sua Estação de Trabalho</h2>
+                </div>
+                <p class="section-helper">Combine com itens de alta performance selecionados para escritórios.</p>
+            </div>
+
+            <div class="cross-sell-card">
+                <div class="cross-sell-media">
+                    <img src="mouse.jpg" alt="Comparativo ergonômico mostrando postura natural do punho com o Mouse Vertical">
+                </div>
+                <div class="cross-sell-body">
+                    <span class="tag-ergonomic">Recomendado por Especialistas em Ergonomia</span>
+                    <h3>Mouse Ergonômico Vertical Sem Fio Silence</h3>
+                    <p>Reduz a torção do antebraço e a fadiga muscular durante longas jornadas no computador, complementando o visual executivo da sua mesa.</p>
+                    <div class="cross-sell-footer">
+                        <div class="cross-sell-price">
+                            <span class="label">Adicione ao pedido por</span>
+                            <strong>R$ 149,90</strong>
+                        </div>
+                        <button type="button" id="btn-cross-sell" class="btn-secondary-cta">+ Adicionar ao Pedido</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 OfficeSupply Online — Equipamentos e Soluções Corporativas para Escritório.</p>
+            <p class="footer-note">Compra 100% Segura • Atendimento Corporativo Dedicado</p>
+        </div>
+    </footer>
+
+    <script>
+        const qtyInput = document.getElementById('qty-input');
+        const toast = document.getElementById('cart-toast');
+
+        document.getElementById('qty-minus').addEventListener('click', () => {
+            const val = parseInt(qtyInput.value, 10) || 1;
+            if (val > 1) qtyInput.value = val - 1;
+        });
+
+        document.getElementById('qty-plus').addEventListener('click', () => {
+            const val = parseInt(qtyInput.value, 10) || 1;
+            if (val < 50) qtyInput.value = val + 1;
+        });
+
+        function showToast(message) {
+            toast.textContent = message;
+            toast.hidden = false;
+        }
+
+        document.getElementById('btn-add-cart').addEventListener('click', () => {
+            const qty = parseInt(qtyInput.value, 10) || 1;
+            const total = (qty * 299.90).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+            showToast(`${qty}x Kit Escritório Premium (${total}) adicionado ao carrinho com Frete Grátis.`);
+        });
+
+        document.getElementById('btn-cross-sell').addEventListener('click', (e) => {
+            e.target.textContent = '✓ Adicionado ao Pedido';
+            e.target.classList.add('is-added');
+            showToast('Mouse Ergonômico Vertical (+ R$ 149,90) incluído no seu carrinho!');
+        });
+    </script>
+</body>
+</html>
